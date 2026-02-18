@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://palmharbortreeservices.com/sitemap.xml
